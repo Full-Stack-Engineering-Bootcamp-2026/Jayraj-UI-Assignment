@@ -1,0 +1,76 @@
+body{
+    background-color:#f5f6fa;
+
+}
+
+.heroText{
+    padding-left: 40px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between; /* Optional: adds even spacing if desired */
+    align-items: center; /* Optional: vertically centers items */
+    width: 100%;
+    padding: 10px; 
+    border-bottom: solid 1px rgb(188, 180, 180);
+
+}
+.searchbar{
+    margin-left: 20px;
+    width: 230px;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    background-color:aliceblue;
+
+}
+input{
+    background-color: aliceblue;
+    border: none;
+}
+button{
+    background-color: aliceblue;
+    border: none;
+}
+
+.newOrder{
+    float:right;
+    color: white;
+    background-color: #339900;
+    border-radius: 5px;
+    margin-right:  50px;
+    padding: 10px;
+}
+
+form{
+    margin-left: 40px;
+    background-color: white;
+    width: 500px;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+
+#inputbox{
+    width: 450px;
+    padding: 10px ;
+    border-radius: 10px;
+    background-color: white;
+    border: 0.1px solid ; 
+}
+
+#createOrder{
+    background-color: #339900;
+    color: white;
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#cancel{
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 12px;
+    border-radius: 10px;
+    color: aliceblue;
+}

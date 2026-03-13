@@ -1,0 +1,99 @@
+.rigthHalf{
+    background-color: #f5f6fa;
+
+
+}
+
+.heroText{
+    padding-left: 40px;
+}
+.boxs{
+    display: flex;
+    padding-left: 20px;
+}
+.card { 
+    background-color: white;
+    border-radius: 10px;
+    height: 200px;
+    width: 300px;
+    margin: 20px;
+    padding: 10px;
+}
+.growth{
+    color: green;
+    display: flex;
+}
+.secondRow{
+    display: flex;
+    padding-left: 20px;
+}
+.orders{
+    padding: 20px;
+    width: 800px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+
+}
+
+.activity{
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    width: 510px;
+}
+
+table{
+    padding: 10px;
+}
+
+tr{
+    padding: 10px;
+}
+
+td{
+    padding: 20px ;
+}
+ul{
+  list-style-type: none; /* Removes the bullets */
+  
+}
+li{
+    padding-left: 10px;
+    margin: 20px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between; 
+    width: 100%;
+    padding: 10px; 
+    border-bottom: solid 1px rgb(188, 180, 180);
+
+}
+.searchbar{
+    margin-left: 20px;
+    width: 230px;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    background-color:aliceblue;
+
+}
+input{
+    background-color: aliceblue;
+    border: none;
+}
+button{
+    background-color: aliceblue;
+    border: none;
+}
+
+.newOrder{
+    color: white;
+    background-color: #339900;
+    border-radius: 5px;
+    margin-right:  50px;
+    padding: 10px;
+}

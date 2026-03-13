@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    
+    <div class="rigthHalf">
+
+
+    <nav class="navbar">
+        <div class="searchbar">
+        <input type="text" placeholder="Search anything">
+        <button>OK</button>
+        </div>
+        <div class="buttons">
+        <button class="newOrder" onclick="window.location.href='orders.html'">Orders</button>
+        <button class="newOrder" onclick="window.location.href='newOrder.html'">+ New Order</button>
+        </div>
+    </nav>
+
+    <div class="heroText">
+    <h1>Dashboard</h1>
+    <p>Welcome back, Jayraj. Here's what's happening with your bussiness today</p>
+    </div>
+    <div class="boxs">
+    <div class="card">
+        <p>Total Revenue</p>
+        <h1>$42,938</h1>
+        <p class="growth">+12.5%</p> via last month
+    </div>
+    <div class="card">
+        <p>Active Users</p>
+        <h1>2,9002</h1>
+        <p class="growth">+6.5%</p> via last month
+    </div>
+    <div class="card">
+        <p>Total Orders</p>
+        <h1>2,645</h1>
+        <p class="growth">+2.5%</p> via last month
+    </div>
+    <div class="card">
+        <p>Page Views</p>
+        <h1>450K</h1>
+        <p class="growth">+22.5%</p> via last month
+    </div>
+    </div>
+    
+    <div class="secondRow">
+        <div class="orders">
+
+            <h2>Recent Orders</h2>
+            <p>Latest transactions from your store.<p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Product</th>
+                        <th>Status</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ORD-7891</td>
+                        <td>Emma Watson 
+                            <br>
+                            emma@gmail.com
+                        </td>
+                        <td>Pro Dashboard License</td>
+                        <td>Completed</td>
+                        <td>$299.00</td>
+                    </tr>
+                    <tr>
+                        <td>ORD-7890</td>
+                        <td>James Chen 
+                            <br>
+                            james@gmail.com
+                        </td>
+                        <td>Team Plan Upgrade</td>
+                        <td>Processing</td>
+                        <td>$599.00</td>
+                    </tr>
+                    <tr>
+                        <td>ORD-7889</td>
+                        <td>Sofia Garcia 
+                            <br>
+                            sofia@gmail.com
+                        </td>
+                        <td>Enterprise License</td>
+                        <td>Completed</td>
+                        <td>$1,299.00</td>
+                    </tr>
+                    <tr>
+                        <td>ORD-7888</td>
+                        <td>Alex Thompson 
+                            <br>
+                            alex@gmail.com
+                        </td>
+                        <td>Single License</td>
+                        <td>Pending</td>
+                        <td>$79.00</td>
+                    </tr>
+                    <tr>
+                        <td>ORD-7887</td>
+                        <td>Maria Santos 
+                            <br>
+                            maria@gmail.com
+                        </td>
+                        <td>Pro Dashboard License</td>
+                        <td>Completed</td>
+                        <td>$299.00</td>
+                    </tr>
+                    <tr>
+                        <td>ORD-7886</td>
+                        <td>David kim 
+                            <br>
+                            david@gmail.com
+                        </td>
+                        <td>Team Plan Upgrade</td>
+                        <td>Canceled</td>
+                        <td>$599.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="activity">
+            <ul >
+            <h2>Recent Activity</h2>
+            <p>Latest transactions from your store.<p>
+                <li>
+                    <strong>New Order placed</strong> <br>
+                    Emma Watson purchased Pro Dashboard License
+                    <br>2 min ago
+                </li>
+                <li>
+                    <strong>New Customer registered</strong> <br>
+                    James Chen created an account
+                    <br>12 min ago
+                </li>
+                <li>
+                    <strong>5-star review</strong> <br>
+                    "Easy to use"
+                    <br>1 hour ago
+                </li>
+                <li>
+                    <strong>Payment recived</strong> <br>
+                    $14.99 from Sofia
+                    <br>2 hr ago
+                </li>
+                <li>
+                    <strong>Support ticket resolved</strong> <br>
+                    ticket #485 
+                    <br>2 min ago
+                </li>
+                <li>
+                    <strong>New Order placed</strong> <br>
+                    Alex Thompson purchased Pro Dashboard License
+                    <br>2 min ago
+                </li>
+            </ul>
+        </div>
+    
+
+
+    </div>
+
+    </div>
+    
+</body>
+</html>

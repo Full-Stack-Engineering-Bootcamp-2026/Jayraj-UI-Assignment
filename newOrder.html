@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Orders</title>
+    <link rel="stylesheet" href="neworder.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="searchbar">
+        <input type="text" placeholder="Search anything">
+        <button>OK</button>
+        </div>
+
+        <div class="buttons">
+        <button class="newOrder" onclick="window.location.href='dashboard.html'">Dashboard</button>
+        <button class="newOrder" onclick="window.location.href='orders.html'">Orders</button>
+        </div>
+    </nav>
+    <div>
+
+    <div class="">
+        <div class="heroText">
+            <h2>New Order</h2>
+            <p>Create a new customer order.
+            </div>
+    <form action="">
+        <h3>Order Details</h3>
+        <p>Fill in the information below to create a new order.</p>
+        
+        <h3>Customer Name</h3>
+        <input type="text" name="customerName" id="inputbox" placeholder="e.g. Emma Watson">
+
+        <h3>Customer Email</h3>
+        <input type="text" name="customerEmail" id="inputbox" placeholder="e.g. emma@gmail.com">
+
+        <h3>Product Name</h3>
+        <input type="text" name="productName" id="inputbox" placeholder="e.g Pro Dashboard License">
+
+        <h3>Amount</h3>
+        <input type="number" name="amount" id="inputbox" placeholder="0.00">
+
+        <h3>Status</h3>
+        <select name="status" id="inputbox">
+            <option selected="selected" value="pending">Pending</option>
+            <option value="completed">Completed</option>
+        </select>
+        <br>
+        <button id="createOrder">Create Order</button>
+        <button id="cancel">Cancel</button>
+
+
+    </form>
+
+    </div>
+</body>
+</html>

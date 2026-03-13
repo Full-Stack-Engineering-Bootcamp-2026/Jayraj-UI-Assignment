@@ -1,0 +1,60 @@
+
+body{
+    background-color:#f5f6fa;
+
+}
+
+.heroText{
+    padding-left: 40px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between; /* Optional: adds even spacing if desired */
+    align-items: center; /* Optional: vertically centers items */
+    width: 100%;
+    padding: 10px; 
+    border-bottom: solid 1px rgb(188, 180, 180);
+
+}
+.searchbar{
+    margin-left: 20px;
+    width: 230px;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    background-color:aliceblue;
+    border-bottom: solid 1px rgb(188, 180, 180);
+
+}
+input{
+    background-color: aliceblue;
+    border: none;
+}
+button{
+    background-color: aliceblue;
+    border: none;
+}
+
+.newOrder{
+    float:right;
+    color: white;
+    background-color: #339900;
+    border-radius: 5px;
+    margin-right:  50px;
+    padding: 10px;
+}
+
+table{
+    margin: 40px;
+    
+    width: 100%;
+}
+
+th{
+    padding: 20px;
+    text-align: left;
+}
+td{
+    text-align: left;
+    padding: 10px;
+}
